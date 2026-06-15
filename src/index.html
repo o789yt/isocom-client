@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Изоком | Теплоизоляция, Пароизоляция, Звукоизоляция</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="navbar">
+          <div class="logo">IS<span>OCOM</span></div>
+          <ul class="nav-links">
+            <li><a href="#catalog">Каталог</a></li>
+            <li><a href="#about">О компании</a></li>
+            <li><a href="#applications">Применение</a></li>
+            <li><a href="#contact">Контакты</a></li>
+            <li><a href="#consult" class="btn-outline">Консультация</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="hero-slider" id="heroSlider">
+        <div
+          class="slide active"
+          style="
+            background-image:
+              linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.2)),
+              url(&quot;/slide1.jpg&quot;);
+          "
+        >
+          <div class="slide-content">
+            <h1>Техническая изоляция и изделия из вспененного полиэтилена</h1>
+            <p>
+              Производство и продажа современных изоляционных материалов для
+              строительства, промышленности и быта. Гарантия качества, широкий
+              ассортимент.
+            </p>
+            <a href="#catalog" class="btn-primary">Смотреть продукцию</a>
+          </div>
+        </div>
+        <div
+          class="slide"
+          style="
+            background-image:
+              linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.2)),
+              url(&quot;/slide2.jpg&quot;);
+          "
+        >
+          <div class="slide-content">
+            <h1>Теплоизоляция / Пароизоляция / Звукоизоляция</h1>
+            <p>
+              Комплексные решения для дома, офиса и промышленных объектов.
+              Энергоэффективность и тишина.
+            </p>
+            <a href="#catalog" class="btn-primary">Подробнее</a>
+          </div>
+        </div>
+        <div
+          class="slide"
+          style="
+            background-image:
+              linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.2)),
+              url(&quot;/slide3.jpg&quot;);
+          "
+        >
+          <div class="slide-content">
+            <h1>Собственное производство</h1>
+            <p>
+              Более 500 видов продукции, доставка по всей России. Индивидуальный
+              подход.
+            </p>
+            <a href="#contact" class="btn-primary">Получить консультацию</a>
+          </div>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+
+      <section id="catalog" class="container" style="padding: 80px 0">
+        <h2 class="section-title">Каталог продукции</h2>
+        <p class="section-sub">
+          Мы предлагаем только качественные материалы, соответствующие
+          международным стандартам и требованиям безопасности.
+        </p>
+        <div class="catalog-grid">
+          <div class="catalog-card" data-category-id="rulonnaya">
+            <div
+              class="catalog-img"
+              style="background-image: url(&quot;/kat1.png&quot;)"
+            ></div>
+            <div class="catalog-info">
+              <h3>Рулонная теплоизоляция</h3>
+              <p>
+                Листовой материал для стен, полов, кровли. Подробнее в модальном
+                окне.
+              </p>
+            </div>
+          </div>
+          <div class="catalog-card" data-category-id="trubnaya">
+            <div
+              class="catalog-img"
+              style="background-image: url(&quot;/kat2.png&quot;)"
+            ></div>
+            <div class="catalog-info">
+              <h3>Трубная изоляция</h3>
+              <p>
+                Для систем кондиционирования и отопления. Подробнее в модальном
+                окне.
+              </p>
+            </div>
+          </div>
+          <div class="catalog-card" data-category-id="stykovaya">
+            <div
+              class="catalog-img"
+              style="background-image: url(&quot;/kat3.png&quot;)"
+            ></div>
+            <div class="catalog-info">
+              <h3>Стыковая изоляция (жгуты)</h3>
+              <p>Герметизация швов и стыков. Подробнее в модальном окне.</p>
+            </div>
+          </div>
+          <div class="catalog-card" data-category-id="upakovka">
+            <div
+              class="catalog-img"
+              style="background-image: url(&quot;/kat4.png&quot;)"
+            ></div>
+            <div class="catalog-info">
+              <h3>Упаковочные материалы</h3>
+              <p>Профиль, ложементы, сетка. Подробнее в модальном окне.</p>
+            </div>
+          </div>
+          <div class="catalog-card" data-category-id="sport">
+            <div
+              class="catalog-img"
+              style="background-image: url(&quot;/kat5.png&quot;)"
+            ></div>
+            <div class="catalog-info">
+              <h3>Спортивные товары</h3>
+              <p>
+                Коврики, аквапалки, туристические коврики. Подробнее в модальном
+                окне.
+              </p>
+            </div>
+          </div>
+          <div class="catalog-card" data-category-id="aksessuary">
+            <div
+              class="catalog-img"
+              style="background-image: url(&quot;/kat6.png&quot;)"
+            ></div>
+            <div class="catalog-info">
+              <h3>Аксессуары</h3>
+              <p>
+                Скотч, клей, зажимы для монтажа. Подробнее в модальном окне.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div style="display: none">
+        <div id="modal-content-rulonnaya">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">
+            Рулонная теплоизоляция
+          </h4>
+          <ul style="list-style: none; padding-left: 0">
+            <li>• Демпферная лента ИЗОКОМ</li>
+            <li>• Изоляционные маты</li>
+            <li>• Отражающая изоляция ИЗОКОМ ПФ2</li>
+            <li>• Отражающая изоляция ИЗОКОМ ФТ</li>
+            <li>• Подложка под напольные покрытия ИЗОКОМ П</li>
+            <li>• Рулонная изоляция под систему "плавающий пол"</li>
+            <li>• Универсальная строительная изоляция ИЗОКОМ П</li>
+          </ul>
+        </div>
+
+        <div id="modal-content-trubnaya">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">Трубная изоляция</h4>
+          <ul style="list-style: none; padding-left: 0">
+            <li>• Трубная изоляция (основная)</li>
+            <li>• Трубная изоляция для систем кондиционирования</li>
+            <li>• Трубная Изоляция ИЗОКОМ КРАСНАЯ/СИНЯЯ</li>
+          </ul>
+        </div>
+
+        <div id="modal-content-stykovaya">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">Стыковая изоляция</h4>
+          <ul style="list-style: none; padding-left: 0">
+            <li>• Пенополиэтиленовые жгуты</li>
+          </ul>
+        </div>
+
+        <div id="modal-content-upakovka">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">
+            Упаковочные материалы
+          </h4>
+          <ul style="list-style: none; padding-left: 0">
+            <li>• 3-D уголок</li>
+            <li>• Защитная сетка</li>
+            <li>• Ложементы</li>
+            <li>• Нарезка из листовой изоляции</li>
+            <li>• Пакеты из вспененного полиэтилена</li>
+            <li>• Профиль ИЗОКОМ</li>
+            <li>• Рулонный материал ИЗОКОМ-П</li>
+          </ul>
+        </div>
+
+        <div id="modal-content-sport">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">Спортивные товары</h4>
+          <ul style="list-style: none; padding-left: 0">
+            <li>• Коврик для фитнеса</li>
+            <li>
+              • Ложементы для спорта и отдыха (банан, гитара, кость, яблоко)
+            </li>
+            <li>• Нудлс (аквапалка)</li>
+            <li>• Сидушка туристическая</li>
+          </ul>
+        </div>
+
+        <div id="modal-content-aksessuary">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">Аксессуары</h4>
+          <ul style="list-style: none; padding-left: 0">
+            <li>• Зажимы</li>
+            <li>• Клей</li>
+            <li>• Скотч алюминиевый</li>
+            <li>• Скотч армированный</li>
+            <li>• Скотч металлизированный</li>
+          </ul>
+        </div>
+      </div>
+
+      <section id="about" class="about-section">
+        <div class="container">
+          <h2 class="section-title">О нас</h2>
+          <p class="section-sub">
+            С 2004 года наша компания производит теплоизоляционный материал на
+            основе вспененного полиэтилена. Ассортиментный перечень нашей
+            компании включает большое количество широко распространенной и
+            востребованной продукции для изоляции строительных конструкций стен,
+            полов, кровли, систем вентиляции, для изоляции труб, емкостей,
+            металлоизделий, в том числе для автомобильной промышленности, а
+            также разнообразные виды упаковочных материалов. Мы производим
+            современные универсальные изоляционные материалы, изготовленные на
+            основе вспененного полиэтилена торговой марки ИЗОКОМ. ИЗОКОМ -
+            представляет собой экологически чистый полиэтилен повышенной
+            плотности, вспененный по особой технологии с применением новейшего
+            оборудования позволяющего осуществить многоступенчатый контроль
+            качества. Производство осуществляется на современном оборудовании,
+            изделия прошли сертификацию, высокий уровень развития технологии
+            позволяет постоянно расширять ассортимент продукции, исходя из
+            запросов рынка технической изоляции. Производство насчитывает 7
+            линий. Компания имеет все необходимые лицензии и сертификаты, а
+            также предоставляет гарантию на производимую продукцию. Вся
+            производимая нами продукция поставляется не только на внутренний
+            рынок России, но и экспортируется в страны ближнего зарубежья. Самым
+            главным достоянием компании являются люди – профессионалы, умеющие
+            идти в ногу со временем. Штат сотрудников компании насчитывает более
+            100 человек квалифицированных специалистов. За весь период работы по
+            выпуску продукции из вспененного полиэтилена торговой марки ИЗОКОМ
+            разработано и внедрено множество различных технологий.
+          </p>
+          <div class="stats-row">
+            <div class="stat-item">
+              <div class="stat-number">20+</div>
+              <div class="stat-label">лет успешной работы</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">видов продукции</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">5000 м²</div>
+              <div class="stat-label">производственный комплекс</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">регионов доставки</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="applications" class="container" style="padding: 80px 0">
+        <h2 class="section-title">Области применения</h2>
+        <p class="section-sub">
+          Высокая тепло-, звуко- и влагоизоляция, долговечность, экологичность.
+          Нажмите на карточку, чтобы узнать подробнее.
+        </p>
+        <div class="applications-grid">
+          <div
+            class="app-item"
+            data-app-id="construction"
+            style="
+              background-image: url(&quot;/app1.jpg&quot;);
+              cursor: pointer;
+            "
+          >
+            <h4>Строительство</h4>
+          </div>
+          <div
+            class="app-item"
+            data-app-id="ventilation"
+            style="
+              background-image: url(&quot;/app2.jpg&quot;);
+              cursor: pointer;
+            "
+          >
+            <h4>Вентиляция и кондиционирование</h4>
+          </div>
+          <div
+            class="app-item"
+            data-app-id="packaging"
+            style="
+              background-image: url(&quot;/app3.jpg&quot;);
+              cursor: pointer;
+            "
+          >
+            <h4>Упаковка мебели и техники</h4>
+          </div>
+          <div
+            class="app-item"
+            data-app-id="engineering"
+            style="
+              background-image: url(&quot;/app4.jpg&quot;);
+              cursor: pointer;
+            "
+          >
+            <h4>Инжиниринг / Авто</h4>
+          </div>
+          <div
+            class="app-item"
+            data-app-id="sport"
+            style="
+              background-image: url(&quot;/app5.jpg&quot;);
+              cursor: pointer;
+            "
+          >
+            <h4>Товары для спорта и отдыха</h4>
+          </div>
+          <div
+            class="app-item"
+            data-app-id="protection"
+            style="
+              background-image: url(&quot;/app6.jpg&quot;);
+              cursor: pointer;
+            "
+          >
+            <h4>Защитные материалы</h4>
+          </div>
+        </div>
+      </section>
+
+      <div style="display: none">
+        <div id="app-modal-construction">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">
+            Применение в строительстве
+          </h4>
+          <p>
+            Материалы Isocom широко используются в строительстве для создания
+            комфортного и энергоэффективного микроклимата:
+          </p>
+          <ul style="list-style: none; padding-left: 0">
+            <li>
+              • <strong>Теплоизоляция</strong> – утепление фасадов, кровли,
+              полов и перекрытий (рулонные и листовые материалы).
+            </li>
+            <li>
+              • <strong>Пароизоляция</strong> – защита утеплителя и конструкций
+              от пара и конденсата, продление срока службы здания.
+            </li>
+            <li>
+              • <strong>Звукоизоляция</strong> – создание акустического комфорта
+              в квартирах, коттеджах, офисах.
+            </li>
+            <li>
+              • <strong>Демпферная лента</strong> – для компенсации теплового
+              расширения в стяжке и звукоизоляции "плавающего пола".
+            </li>
+          </ul>
+        </div>
+
+        <div id="app-modal-ventilation">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">
+            Вентиляция и кондиционирование
+          </h4>
+          <p>
+            Для систем вентиляции и кондиционирования Isocom предлагает
+            специализированные решения:
+          </p>
+          <ul style="list-style: none; padding-left: 0">
+            <li>
+              • <strong>Трубная изоляция</strong> – предотвращает образование
+              конденсата на трубопроводах хладагента, повышает эффективность
+              системы.
+            </li>
+            <li>
+              • <strong>Стыковая изоляция (жгуты)</strong> – герметизация вводов
+              труб и воздуховодов, устранение мостиков холода.
+            </li>
+            <li>
+              • <strong>Клей и скотч</strong> – для надежного монтажа
+              изоляционных материалов на воздуховодах и трубах.
+            </li>
+          </ul>
+        </div>
+
+        <div id="app-modal-packaging">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">
+            Упаковка мебели и техники
+          </h4>
+          <p>
+            Вспененный полиэтилен Isocom – идеальный защитный упаковочный
+            материал:
+          </p>
+          <ul style="list-style: none; padding-left: 0">
+            <li>
+              • <strong>Профиль ИЗОКОМ</strong> – защита углов и ребер мебели
+              при транспортировке.
+            </li>
+            <li>
+              • <strong>Ложементы</strong> – индивидуальные ложементы для
+              хрупкой техники и электроники.
+            </li>
+            <li>
+              • <strong>Пакеты и сетка</strong> – защита от царапин, пыли и
+              влаги.
+            </li>
+            <li>
+              • <strong>Рулонный материал</strong> – универсальная прокладка для
+              многослойной упаковки.
+            </li>
+          </ul>
+        </div>
+
+        <div id="app-modal-engineering">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">
+            Инжиниринг и автомобилестроение
+          </h4>
+          <p>Материалы Isocom применяются в технически сложных областях:</p>
+          <ul style="list-style: none; padding-left: 0">
+            <li>
+              • <strong>Тепло- и звукоизоляция</strong> – моторных отсеков,
+              салонов автомобилей, спецтехники.
+            </li>
+            <li>
+              • <strong>Вибрационная изоляция</strong> – прокладки для снижения
+              вибрации оборудования.
+            </li>
+            <li>
+              • <strong>Уплотнительные жгуты</strong> – герметизация узлов и
+              агрегатов.
+            </li>
+          </ul>
+        </div>
+
+        <div id="app-modal-sport">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">
+            Товары для спорта и отдыха
+          </h4>
+          <p>
+            Из вспененного полиэтилена Isocom производятся популярные спортивные
+            аксессуары:
+          </p>
+          <ul style="list-style: none; padding-left: 0">
+            <li>
+              • <strong>Коврики для фитнеса и йоги</strong> – легкие,
+              амортизирующие, не впитывают влагу.
+            </li>
+            <li>
+              • <strong>Туристические сидушки</strong> – защита от холода и
+              влаги на природе.
+            </li>
+            <li>
+              • <strong>Нудлс (аквапалки)</strong> – для занятий аквааэробикой и
+              плаванием.
+            </li>
+            <li>
+              • <strong>Яркие ложементы (банан, гитара, яблоко)</strong> – для
+              игр и отдыха на воде.
+            </li>
+          </ul>
+        </div>
+
+        <div id="app-modal-protection">
+          <h4 style="color: #1e6b5e; margin-bottom: 15px">
+            Защитные материалы
+          </h4>
+          <p>
+            Материалы Isocom обеспечивают надежную защиту в различных сферах:
+          </p>
+          <ul style="list-style: none; padding-left: 0">
+            <li>
+              • <strong>Защита от конденсата и коррозии</strong> – трубная
+              изоляция для инженерных систем.
+            </li>
+            <li>
+              • <strong>Упаковка чувствительных деталей</strong> – ложементы и
+              нарезка для оптики, электроники, стекла.
+            </li>
+            <li>
+              • <strong>Прокладочный материал</strong> – для предотвращения
+              повреждений при складировании и перевозке.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature">
+            <i class="fas fa-certificate"></i>
+            <h3>Сертификаты</h3>
+            <p>
+              Вся продукция соответствует международным и российским стандартам
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fas fa-microchip"></i>
+            <h3>Оборудование</h3>
+            <p>Передовые технологии и современное производство</p>
+          </div>
+          <div class="feature">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Гарантия</h3>
+            <p>
+              Мы уверены в качестве, предоставляем гарантию на всю продукцию
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fas fa-users"></i>
+            <h3>Специалисты</h3>
+            <p>Высококвалифицированные инженеры и технологи</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="consult" class="container">
+        <div class="consult-block">
+          <div class="consult-text">
+            <h2>Получите консультацию по нашей продукции</h2>
+            <p>Оставьте заявку или позвоните нам</p>
+          </div>
+          <div class="consult-buttons">
+            <a href="tel:+74951234567" class="btn-ghost-white"
+              ><i class="fas fa-phone-alt"></i> 8 (495) 123-45-67</a
+            >
+            <a href="#" class="btn-ghost-white open-modal-trigger"
+              ><i class="fas fa-paper-plane"></i> Оставить заявку</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="map-wrapper">
+          <iframe
+            src="https://yandex.ru/map-widget/v1/?um=constructor%3Aba3ad4d28391151e41aa68d17aabc569be73802700fc54142980ac9cdcb3b8c3&amp;source=constructor"
+            width="100%"
+            height="400"
+          >
+          </iframe>
+        </div>
+      </div>
+      <section id="contact" class="contact">
+        <div class="container">
+          <h2 class="section-title">Контакты</h2>
+          <div class="contact-wrapper">
+            <div class="contact-info">
+              <div class="contact-detail">
+                <i class="fas fa-map-marker-alt"></i>
+                <div><strong>Село Городня</strong><br />ул. Садовая, д.40</div>
+              </div>
+              <div class="contact-detail">
+                <i class="fas fa-phone-alt"></i>
+                <div>
+                  <strong>+7 (495) 540-88-88</strong><br />+7 (910) 647-50-76
+                </div>
+              </div>
+              <div class="contact-detail">
+                <i class="fas fa-envelope"></i>
+                <div><strong>info@isocom.ru</strong><br />Отдел продаж</div>
+              </div>
+              <div class="contact-detail">
+                <i class="fab fa-whatsapp"></i>
+                <div>
+                  <strong>WhatsApp / Telegram / MAX</strong><br />+7 (910)
+                  647-50-76
+                </div>
+              </div>
+            </div>
+            <div class="contact-form">
+              <form id="callback-form">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Ваше имя"
+                  required
+                />
+
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="Номер телефона"
+                  required
+                />
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Email (необязательно)"
+                />
+
+                <textarea
+                  rows="3"
+                  id="message"
+                  name="message"
+                  placeholder="Тип объекта, площадь, пожелания..."
+                ></textarea>
+
+                <button type="submit">
+                  <i class="fas fa-paper-plane"></i> Отправить заявку
+                </button>
+                <p style="font-size: 0.75rem; margin-top: 16px; opacity: 0.7">
+                  Нажимая кнопку, вы соглашаетесь с обработкой данных
+                </p>
+              </form>
+              <div
+                id="form-feedback"
+                style="margin-top: 15px; font-weight: 500; text-align: center"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="logo" style="color: white; background: none">
+            IS<span style="color: #ffb347">OCOM</span>
+          </div>
+          <p>
+            © 2026 Изоком — производство и продажа теплоизоляции, пароизоляции,
+            звукоизоляции.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      id="modalForm"
+      style="
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.7);
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+      "
+    >
+      <div
+        style="
+          background: white;
+          max-width: 500px;
+          width: 90%;
+          border-radius: 32px;
+          padding: 30px;
+          position: relative;
+        "
+      >
+        <span
+          style="
+            position: absolute;
+            right: 20px;
+            top: 15px;
+            font-size: 28px;
+            cursor: pointer;
+          "
+          id="closeModal"
+          >&times;</span
+        >
+        <h3>Оставить заявку</h3>
+        <form id="modalFormSubmit">
+          <input
+            type="text"
+            placeholder="Имя"
+            id="modalName"
+            name="name"
+            required
+          />
+          <input
+            type="tel"
+            placeholder="Телефон"
+            id="modalPhone"
+            name="phone"
+            required
+          />
+          <textarea
+            placeholder="Комментарий"
+            rows="3"
+            id="modalMsg"
+            name="message"
+          ></textarea>
+          <button
+            type="submit"
+            style="
+              background: #2c8f7c;
+              color: white;
+              width: 100%;
+              padding: 12px;
+              border-radius: 40px;
+            "
+          >
+            Отправить
+          </button>
+        </form>
+        <div id="modalFeedback"></div>
+      </div>
+    </div>
+
+    <script type="module" src="./scripts/main.js"></script>
+  </body>
+</html>
